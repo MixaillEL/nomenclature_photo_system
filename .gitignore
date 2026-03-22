@@ -1,0 +1,20 @@
+.changescope/
+.mpcode.toml
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Generated outputs
+diagnostics_output/
+normalized_output/
+search_ready_output/
+photo_mvp_output/
+logs/
+temp/
+
+# Local operational data
+merchant_catalog.csv
+*.log

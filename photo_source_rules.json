@@ -1,0 +1,32 @@
+{
+  "blacklisted_domains": [
+    "chieseromaniche.it",
+    "pinterest.com",
+    "www.pinterest.com",
+    "facebook.com",
+    "www.facebook.com",
+    "instagram.com",
+    "www.instagram.com",
+    "youtube.com",
+    "www.youtube.com",
+    "tiktok.com",
+    "www.tiktok.com"
+  ],
+  "preferred_domain_keywords": [
+    "rozetka",
+    "silpo",
+    "metro",
+    "auchan",
+    "novus",
+    "maudau",
+    "zakaz",
+    "fozzy",
+    "atbmarket",
+    "varus",
+    "winetime",
+    "goodwine",
+    "shop",
+    "market",
+    "store"
+  ]
+}
